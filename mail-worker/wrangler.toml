@@ -62,7 +62,7 @@ domain = [
   "hprail.eu.cc"
 ]				#邮件域名可可配置多个 示例: ["example1.com","example2.com"]
 admin = "admin@happinessrailway.com"					#管理员的邮箱	示例: admin@example.com
-jwt_secret = "5e59074e-4843-463a-a942-272ac5b78eae"			#jwt令牌的密钥,随便填一串字符串
+#jwt_secret = "5e59074e-4843-463a-a942-272ac5b78eae"			#jwt令牌的密钥,随便填一串字符串
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
